@@ -1,0 +1,18 @@
+# Local configuration and personal data
+.env
+.env.*
+!.env.example
+uploads/
+
+# Development outputs
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
