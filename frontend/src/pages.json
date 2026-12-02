@@ -1,0 +1,10 @@
+{
+  "pages": [
+    { "path": "pages/start/index", "style": { "navigationBarTitleText": "校区账号" } },
+    { "path": "pages/board/index", "style": { "navigationBarTitleText": "同学有料" } },
+    { "path": "pages/detail/index", "style": { "navigationBarTitleText": "材料详情", "enableShareAppMessage": true } },
+    { "path": "pages/publish/index", "style": { "navigationBarTitleText": "发布" } },
+    { "path": "pages/chat/index", "style": { "navigationBarTitleText": "私信与约见" } }
+  ],
+  "globalStyle": { "navigationStyle": "custom", "backgroundColor": "#f7f8f4" }
+}

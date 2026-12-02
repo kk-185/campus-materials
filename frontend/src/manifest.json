@@ -1,0 +1,9 @@
+{
+  "name": "同学有料",
+  "appid": "__UNI__CAMPUSMATERIALS",
+  "versionName": "0.1.0",
+  "versionCode": 1,
+  "uniStatistics": { "enable": false },
+  "mp-weixin": { "appid": "touristappid", "setting": { "urlCheck": false, "es6": true }, "usingComponents": true },
+  "h5": { "title": "同学有料", "router": { "mode": "hash", "base": "./" } }
+}
